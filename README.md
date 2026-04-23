@@ -4,13 +4,15 @@ Shared TypeScript types and runtime validators for Distortion-aware brushing dat
 
 Use this package when you need to check that raw HD/LD input or a preprocessed DAB dataset has the shape expected by `@dabrush/preprocess-js`, `@dabrush/engine`, and `@dabrush/web`.
 
-## Install
+## Install From GitHub
 
 ```bash
-yarn add @dabrush/schema
+yarn add github:distortion-aware-brushing/schema#main
 # or
-npm install @dabrush/schema
+npm install github:distortion-aware-brushing/schema#main
 ```
+
+The package is not published to npm yet. GitHub installation runs the package `prepare` script and builds `dist/` locally during install.
 
 ## Data Shapes
 
